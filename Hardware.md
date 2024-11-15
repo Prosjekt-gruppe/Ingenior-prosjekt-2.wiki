@@ -1,5 +1,10 @@
-## Deler
-
+## Komponenter
+|Komponent|Navn|Bruk|
+|:---------:|:---:|:-----:|
+|Motor|Generisk vibrasjons motor|Vibrasjon|
+|NFC sensor|RFID Mini RC522|NFC avlesning|
+|Time to flight|VL53L1X|Avstands måling|
+|ESP32|ESP32-S3|MCU|
 
 ## Fargekode
 <table>
