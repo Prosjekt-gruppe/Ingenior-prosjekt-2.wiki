@@ -1,4 +1,5 @@
 - [Home](Home)
 - [[Hardware]]
+  - [[Hardware#fargekode]]
 - [Web](Web)
 - [Test](Test)
