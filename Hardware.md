@@ -16,6 +16,7 @@
 |-|-|
 |Svart sirkel|Motor|
 |Svart firekant|Avstands sensor|
+
 ![image](https://github.com/user-attachments/assets/c98a0234-d9b2-4b19-9a01-7485ced1e7c5)
 
 
