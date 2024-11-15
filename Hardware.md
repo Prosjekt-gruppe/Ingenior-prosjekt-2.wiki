@@ -22,12 +22,12 @@
 
 |Farge|Funksjon|
 |-|-|
-||5v|
-|Svart|GND|
-|Orange|3.3V|
-|Hvit|Signal til transistor|
+|TBD|Avstand sensor 1|
+|Svart|Avstand sensor 2|
+|Orange|Avstand sensor 3|
+|Hvit|NFC Avleser|
 
 </td></tr> </table>
 
 ## Krets diagram
-![image](https://github.com/user-attachments/assets/5bbdf255-e1c3-485c-af90-16b6441602b6)
+![image](https://github.com/user-attachments/assets/f2be53a7-ca32-40a0-aab8-f937f95e860a)
