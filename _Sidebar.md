@@ -1,3 +1,3 @@
 - [Home](Home)
-- [Web](Web]
+- [Web](Web)
 - [Test](Test)
