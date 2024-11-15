@@ -1,3 +1,4 @@
+# Hosts
 The site is hosted at:
 
 [https://gruppe1.tech/](https://gruppe1.tech/)
@@ -5,6 +6,8 @@ The site is hosted at:
 Testing is done at:
 
 [https://gruppe1.tech/front](https://gruppe1.tech/front)
+
+# MQTT
 
 You can connect to our MQTT broker using the following hostname:
 
