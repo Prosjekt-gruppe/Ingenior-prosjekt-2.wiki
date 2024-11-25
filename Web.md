@@ -20,5 +20,5 @@ You need to ask admin for username and password.
 
 How things lookk
 
-![webserver](assets/webschematic.png)
+![webserver](assets/webschematic_light.png)
 
