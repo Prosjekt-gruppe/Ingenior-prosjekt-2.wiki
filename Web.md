@@ -18,7 +18,5 @@ You need to ask admin for username and password.
 
 # Web Server Overview
 
-How things lookk
-
 ![webserver](assets/webschematic_light.png)
 
