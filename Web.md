@@ -14,3 +14,9 @@ You can connect to our MQTT broker using the following hostname:
 `mqtt.gruppe1.tech`
 
 You need to ask admin for username and password.
+
+
+# Web Server Overview
+
+![webserver](assets/webschematic.png)
+
