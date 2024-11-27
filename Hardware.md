@@ -44,12 +44,12 @@
 
 </td><td>
 
-|Farge|Funksjon|
-|-|-|
-|TBD|Avstand sensor 1|
-|Svart|Avstand sensor 2|
-|Orange|Avstand sensor 3|
-|Hvit|NFC Avleser|
+|Farge|Funksjon|Pin|
+|-|-|-|
+|TBD|Avstand sensor 1|SCL 8, SDA 9|
+|Svart|Avstand sensor 2|SCL 10, SDA 11|
+|Orange|Avstand sensor 3|SCL 12, SDA 13|
+|Hvit|NFC Avleser||
 
 </td></tr> </table>
 
