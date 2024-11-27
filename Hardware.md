@@ -46,9 +46,9 @@
 
 |Farge|Funksjon|Pin|
 |-|-|-|
-|TBD|Avstand sensor 1|SCL 8, SDA 9|
-|Svart|Avstand sensor 2|SCL 10, SDA 11|
-|Orange|Avstand sensor 3|SCL 12, SDA 13|
+|TBD|Avstand sensor 1|SDA 8, SCL  9|
+|Svart|Avstand sensor 2|SDA 10, SCL  11|
+|Orange|Avstand sensor 3|SDA 12, SCL  13|
 |Hvit|NFC Avleser||
 
 </td></tr> </table>
