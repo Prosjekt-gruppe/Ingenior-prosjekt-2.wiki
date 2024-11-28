@@ -1,4 +1,4 @@
-### Shortcuts:
+**Shortcuts:**
 - [Home](Home)
 - [[Hardware]]
 - [Web](Web)
