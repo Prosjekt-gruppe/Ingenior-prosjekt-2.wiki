@@ -2,8 +2,8 @@
 
 
 #### Hva vi har å tilby
-Hardware [info](https://github.com/Prosjekt-gruppe/Ingenior-prosjekt-2/wiki/Hardware)\
-Web [info](https://github.com/Prosjekt-gruppe/Ingenior-prosjekt-2/wiki/Web)
+[Hardware](https://github.com/Prosjekt-gruppe/Ingenior-prosjekt-2/wiki/Hardware)\
+[Web](https://github.com/Prosjekt-gruppe/Ingenior-prosjekt-2/wiki/Web)
 
 **Hvordan skal jeg bruke den?**
 
