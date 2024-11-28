@@ -7,7 +7,7 @@
 |Time to flight|VL53L1X|Avstands måling|
 |ESP32|ESP32-S3|MCU|
 
-## Overordnet finksjonsdiagram
+## Overordnet funksjonsdiagram
 ![image](https://github.com/user-attachments/assets/c294dbef-eb23-49ce-938a-6c0d3ad9677d)
 
 ## Krets diagram
